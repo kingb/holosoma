@@ -35,5 +35,10 @@ __pycache__
 .runtime/
 .claude/
 .logs/
+.beads/
+embeddeddolt/
 holosoma_config.yaml
 wandb-metadata.json
+state.json
+CLAUDE.md
+CLAUDE.local.md
